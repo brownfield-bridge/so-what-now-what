@@ -4,6 +4,8 @@ The companion repository for *So What, Now What*, a newsletter for decision-make
 
 This repo houses the downloadable artefacts that ship with each issue: paste-and-run prompts, framework one-pagers, starter templates, and installable skills.
 
+Each issue also has a full guide, with the kit explained step by step, at **[brownfieldbridge.com/guides](https://brownfieldbridge.com/guides)**. The newsletter itself is on [LinkedIn](https://www.linkedin.com/newsletters/so-what-now-what-7476003815620558850); new issues come about once a month, with no fixed schedule.
+
 ## Structure
 
 ```
